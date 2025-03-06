@@ -21,7 +21,7 @@ public class ExerciseData {
     private void loadDataFromDatabase() {
         String url = "jdbc:mysql://127.0.0.1:3306/exercise_database?serverTimezone=UTC";
         String user = "root";
-        String password = "";
+        String password = "789789aA";
 
         String query = "SELECT name, calories FROM exercise_data";
 

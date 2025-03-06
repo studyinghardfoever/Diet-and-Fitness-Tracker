@@ -9,7 +9,7 @@ public class InsertExerciseData {
     public static void main(String[] args) {
         String url = "jdbc:mysql://127.0.0.1:3306/exercise_database?serverTimezone=UTC";
         String user = "root";
-        String password = "";
+        String password = "789789aA";
 
 
         Object[][] data = {

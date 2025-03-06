@@ -9,7 +9,7 @@ public class InsertFoodData {
     public static void main(String[] args) {
         String url = "jdbc:mysql://127.0.0.1:3306/exercise_database?serverTimezone=UTC";
         String user = "root";
-        String password = "";
+        String password = "789789aA";
 
         Object[][] data = {
                 //1.name  2.serving_size 3.calories_per_serving  4.protein  5.fat  6.carbohydrates
